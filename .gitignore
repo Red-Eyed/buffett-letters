@@ -1,3 +1,4 @@
-/*
-!/.gitignore
-!/index.html
+/work_dir/
+/reader.html
+/buffett-letters.html
+.DS_Store

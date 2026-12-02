@@ -1,0 +1,1337 @@
+{
+  "downloadedAt": "2026-12-02T06:24:11.029Z",
+  "scope": "All 97 documents in the cited 1956–2025 catalog (91 Buffett documents and 6 other-author documents), every PDF linked by the RBCPA historical-letter index, and identified 2023–2026 standalone Buffett messages. This is not a guarantee that every surviving private or public letter has been discovered.",
+  "records": [
+    {
+      "file": "collections/catalog-source.json",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/catalog.json",
+      "kind": "third-party index; metadata not independently verified",
+      "bytes": 66359,
+      "sha256": "a8ccef46c01c15030c240b0e038736c54022e27adef1f1b172e9e71ad5114995"
+    },
+    {
+      "file": "collections/buffett/1956_Agreement_19560501.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1956_Agreement_19560501.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1956,
+      "signingDate": "1956-05-01",
+      "originalSource": "https://www.gurufocus.com/news/126451/original-warren-buffett-partnership-agreement-found-here",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 19208,
+      "sha256": "d0d8c5ed74033813dc75c62a25c81d6b7fda74e0a701780e5f3f70b1adf8b7c7"
+    },
+    {
+      "file": "collections/buffett/1957_Letter_195802.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1957_Letter_195802.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1957,
+      "signingDate": "1958-02",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 104914,
+      "sha256": "df67e01aec298fc5ecb5dca15a94e8ba211c26ccfaac1124a17c1dbaa551ddd5"
+    },
+    {
+      "file": "collections/buffett/1958_Letter_19590211.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1958_Letter_19590211.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1958,
+      "signingDate": "1959-02-11",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 105745,
+      "sha256": "da00e87de16b584bdba6a2488781450355c8af907e216245c87c1488c675662c"
+    },
+    {
+      "file": "collections/buffett/1959_Letter_19600220.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1959_Letter_19600220.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1959,
+      "signingDate": "1960-02-20",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 103015,
+      "sha256": "2d5996b9bef7a7d6abe7eedacd35e3489c6839cfa49e96e80b4edf0c3af793cd"
+    },
+    {
+      "file": "collections/buffett/1960_Letter_19610130.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1960_Letter_19610130.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1960,
+      "signingDate": "1961-01-30",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 114393,
+      "sha256": "be5e78047d13d408b015f10a0cc4596ed0f4dfda79d61a032246714c5e0aa925"
+    },
+    {
+      "file": "collections/buffett/1961_Letter(1)_19610722.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1961_Letter(1)_19610722.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1961,
+      "signingDate": "1961-07-22",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 105798,
+      "sha256": "48720492a39401a0d3df480ac186a251d1d744750123b855e47e092f85e85459"
+    },
+    {
+      "file": "collections/buffett/1961_Letter(2)_19620124.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1961_Letter(2)_19620124.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1961,
+      "signingDate": "1962-01-24",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 128217,
+      "sha256": "7af202e5dca7cd1347a5e319c7a52e96872ba52f62e1a5d20dba4bdfab37b360"
+    },
+    {
+      "file": "collections/buffett/1962_Letter(1)_19620706.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1962_Letter(1)_19620706.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1962,
+      "signingDate": "1962-07-06",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 111433,
+      "sha256": "aa931a37887f247ee7e07c9066e67ae590ff42a55dc1bc1d089e474d38c92d0e"
+    },
+    {
+      "file": "collections/buffett/1962_Letter(2)_19621101.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1962_Letter(2)_19621101.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1962,
+      "signingDate": "1962-11-01",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 103888,
+      "sha256": "e9e100300473991f3d18dab06161a2a623f804ee2f4914b87d7090a7817320c9"
+    },
+    {
+      "file": "collections/buffett/1962_Letter(3)_19630118.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1962_Letter(3)_19630118.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1962,
+      "signingDate": "1963-01-18",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 138970,
+      "sha256": "52438e3417539960aa67ad63207d5e520fd2aa5448a70459d90577776e04e6da"
+    },
+    {
+      "file": "collections/buffett/1963_Letter(1)_19630710.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1963_Letter(1)_19630710.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1963,
+      "signingDate": "1963-07-10",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 126030,
+      "sha256": "46baf2842e95b9cd4ce1e37a2ec1150ee5f8bf8835443c97f624fb8ba51f4acf"
+    },
+    {
+      "file": "collections/buffett/1963_Letter(2)_19631106.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1963_Letter(2)_19631106.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1963,
+      "signingDate": "1963-11-06",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 101343,
+      "sha256": "a629f09ce7b124fe81f9caede32e596fc9cc9dc7ebe6f2b5838f588dab601a24"
+    },
+    {
+      "file": "collections/buffett/1963_Letter(3)_19640118.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1963_Letter(3)_19640118.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1963,
+      "signingDate": "1964-01-18",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 143836,
+      "sha256": "57c1d69aea39c9a87c9e98546ee9718195e93a584985b22c317159958b8c08fb"
+    },
+    {
+      "file": "collections/buffett/1964_Letter(1)_19640708.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1964_Letter(1)_19640708.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1964,
+      "signingDate": "1964-07-08",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 110338,
+      "sha256": "1a3486aa87db6b57e8f86fd73ce0e6918284e2a858054a70d2e52fdc48711488"
+    },
+    {
+      "file": "collections/buffett/1964_Letter(2)_19650118.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1964_Letter(2)_19650118.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1964,
+      "signingDate": "1965-01-18",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 147435,
+      "sha256": "2a37c5b6528ed6f0dfecf5bcd98f7b7b8dbdd001fc6b5cdbf95286045bd7f60f"
+    },
+    {
+      "file": "collections/buffett/1965_Letter(1)_19650709.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1965_Letter(1)_19650709.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1965,
+      "signingDate": "1965-07-09",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 110684,
+      "sha256": "c42f31287e4580b26699606d30adc6f43338960385136dd60557b327457a7845"
+    },
+    {
+      "file": "collections/buffett/1965_Letter(2)_19651101.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1965_Letter(2)_19651101.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1965,
+      "signingDate": "1965-11-01",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 100697,
+      "sha256": "32344d6a73bafa06c79a64d09da1bdffa6aef6a3666a7e26f724152361e71d05"
+    },
+    {
+      "file": "collections/buffett/1965_Letter(3)_19660120.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1965_Letter(3)_19660120.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1965,
+      "signingDate": "1966-01-20",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 137112,
+      "sha256": "6b0598d8d35d1657f79d40ea8a4ef1f37a93b806211df0e074742c815f415b16"
+    },
+    {
+      "file": "collections/buffett/1966_Letter(1)_19660712.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1966_Letter(1)_19660712.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1966,
+      "signingDate": "1966-07-12",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 113758,
+      "sha256": "a4a1b5792acfc6910a35d3370141125f4c47ba9a6ec1778b24609263737fe902"
+    },
+    {
+      "file": "collections/buffett/1966_Letter(2)_19661101.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1966_Letter(2)_19661101.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1966,
+      "signingDate": "1966-11-01",
+      "originalSource": "https://www.rbcpa.com/warren-e-buffett/buffett-letters-1959-present/",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 22010,
+      "sha256": "2bc7332198ae8232594f9739afe4531fbe87925c534f0a96859ca2ec057412f6"
+    },
+    {
+      "file": "collections/buffett/1966_Letter(3)_19670125.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1966_Letter(3)_19670125.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1966,
+      "signingDate": "1967-01-25",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 126005,
+      "sha256": "8259bb32bb7108bd1eb4aa306bd33554b8ada4f31749b9cd77425320b971b1e1"
+    },
+    {
+      "file": "collections/buffett/1967_Letter(1)_19670712.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1967_Letter(1)_19670712.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1967,
+      "signingDate": "1967-07-12",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 106195,
+      "sha256": "78b13e14bfa1cbed02946fd816f0712a76442be55b50416c57f157d18d34009c"
+    },
+    {
+      "file": "collections/buffett/1967_Letter(2)_19671009.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1967_Letter(2)_19671009.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1967,
+      "signingDate": "1967-10-09",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 112646,
+      "sha256": "41eb5b347cb1aaf7e4ce2abe66675feda125a81a6b88c0740eb5679bd052f190"
+    },
+    {
+      "file": "collections/buffett/1967_Letter(3)_19671101.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1967_Letter(3)_19671101.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1967,
+      "signingDate": "1967-11-01",
+      "originalSource": "https://www.rbcpa.com/warren-e-buffett/buffett-letters-1959-present/",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 18027,
+      "sha256": "8bbcc12db720bc8f519d70772c22a1b3286efd927d5b1fa4f23d8d0532d378aa"
+    },
+    {
+      "file": "collections/buffett/1967_Letter(4)_19680124.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1967_Letter(4)_19680124.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1967,
+      "signingDate": "1968-01-24",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 112282,
+      "sha256": "160b8146e57e4696b1fbe1b7ec2712510b52522eca8318e37adf1283679434d9"
+    },
+    {
+      "file": "collections/buffett/1968_Letter(1)_19680711.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1968_Letter(1)_19680711.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1968,
+      "signingDate": "1968-07-11",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 107932,
+      "sha256": "e6ad676f931cafdfe38d63f2dce393ee8ad037a02af05ebb3051de8b3e683d1a"
+    },
+    {
+      "file": "collections/buffett/1968_Letter(2)_19681101.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1968_Letter(2)_19681101.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1968,
+      "signingDate": "1968-11-01",
+      "originalSource": "https://www.rbcpa.com/warren-e-buffett/buffett-letters-1959-present/",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 17803,
+      "sha256": "a8d95e6fde6b16be3cff9bd4cb935d4809cac9e349a01364ca36f36fea0e2649"
+    },
+    {
+      "file": "collections/buffett/1968_Letter(3)_19690122.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1968_Letter(3)_19690122.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1968,
+      "signingDate": "1969-01-22",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 118249,
+      "sha256": "b3c829e462a1f403e1d9df404dd2079768c986f2bd1a8272cce55eaa45a6a203"
+    },
+    {
+      "file": "collections/buffett/1969_Letter(1)_19690529.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1969_Letter(1)_19690529.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1969,
+      "signingDate": "1969-05-29",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 106927,
+      "sha256": "08453b615b42550c0a5ed3e838ffc4116e27ca581f28cbd419abf69e19f42011"
+    },
+    {
+      "file": "collections/buffett/1969_Letter(2)_19691009.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1969_Letter(2)_19691009.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1969,
+      "signingDate": "1969-10-09",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 115853,
+      "sha256": "92e07bb9bfecc48ecf0ab551fba9e0a99ced022e3afb46e6ed10360fd6ba2ca5"
+    },
+    {
+      "file": "collections/buffett/1969_Letter(3)_19691205.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1969_Letter(3)_19691205.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1969,
+      "signingDate": "1969-12-05",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 110376,
+      "sha256": "decf68602471268b49b82854f83bebd3dd94c0ef009b34cb7a4b0480bf6a1501"
+    },
+    {
+      "file": "collections/buffett/1969_Letter(4)_19691226.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1969_Letter(4)_19691226.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1969,
+      "signingDate": "1969-12-26",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 110773,
+      "sha256": "a524db0b4a468c308a25984d871cd0bcb733ca50320d2c331c126e94c4cd1d5a"
+    },
+    {
+      "file": "collections/buffett/1969_Letter(5)_19700225.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1969_Letter(5)_19700225.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1969,
+      "signingDate": "1970-02-25",
+      "originalSource": "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 130695,
+      "sha256": "7247896473f2f1e82ee3cd3c551860e2af41f5b7b83cf1eb7f46a0a836794e90"
+    },
+    {
+      "file": "collections/buffett/1970_Letter_19710315.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1970_Letter_19710315.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1970,
+      "signingDate": "1971-03-15",
+      "originalSource": "referance/1965-2012_Berkshire_Hathaway_Letters_to_Shareholders.epub",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 25080,
+      "sha256": "e41682089324d89ab6c55e11257830544cb6e3d80ecaa459a0fe105fc9bfc9bb"
+    },
+    {
+      "file": "collections/buffett/1971_Letter_19720313.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1971_Letter_19720313.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1971,
+      "signingDate": "1972-03-13",
+      "originalSource": "referance/1965-2012_Berkshire_Hathaway_Letters_to_Shareholders.epub",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 27195,
+      "sha256": "abe0d1bf3bb6c6d06db88b1dd98b05652eb5b12bccea1871261b7744218d1cbb"
+    },
+    {
+      "file": "collections/buffett/1972_Letter_19730316.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1972_Letter_19730316.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1972,
+      "signingDate": "1973-03-16",
+      "originalSource": "referance/1965-2012_Berkshire_Hathaway_Letters_to_Shareholders.epub",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 29454,
+      "sha256": "4a240e4ec109b1b32611ae6d3e4a83000e36eda29f2ff3fbc5a8eb4036cd6206"
+    },
+    {
+      "file": "collections/buffett/1973_Letter_19740329.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1973_Letter_19740329.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1973,
+      "signingDate": "1974-03-29",
+      "originalSource": "referance/1965-2012_Berkshire_Hathaway_Letters_to_Shareholders.epub",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 35203,
+      "sha256": "754d440e322ba5af5fa5aa64e8365bc0857be30632fdabcb55b3932d12e870c7"
+    },
+    {
+      "file": "collections/buffett/1974_Letter_19750331.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1974_Letter_19750331.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1974,
+      "signingDate": "1975-03-31",
+      "originalSource": "referance/1965-2012_Berkshire_Hathaway_Letters_to_Shareholders.epub",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 33957,
+      "sha256": "a4f29fd98f952f8f3c260c0aa5c1a71c600a29ecef926968a2600287ef88805f"
+    },
+    {
+      "file": "collections/buffett/1975_Letter_197604.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1975_Letter_197604.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1975,
+      "signingDate": "1976-04",
+      "originalSource": "referance/1965-2012_Berkshire_Hathaway_Letters_to_Shareholders.epub",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 36346,
+      "sha256": "739acc48de529c4f358924444b5df5234ddeaa349984f5d696e73ffaf0315788"
+    },
+    {
+      "file": "collections/buffett/1976_Letter_19770321.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1976_Letter_19770321.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1976,
+      "signingDate": "1977-03-21",
+      "originalSource": "referance/1965-2012_Berkshire_Hathaway_Letters_to_Shareholders.epub",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 37207,
+      "sha256": "34d89a2e535e4eb80c962cc945311e29313fbe8a18d47e825f916c5883d24b4f"
+    },
+    {
+      "file": "collections/buffett/1977_Letter_19780314.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1977_Letter_19780314.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1977,
+      "signingDate": "1978-03-14",
+      "originalSource": "referance/1965-2012_Berkshire_Hathaway_Letters_to_Shareholders.epub",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 31331,
+      "sha256": "914b6b76490734ed84de239d03dd026ecb9bd81d3599472151f2383b09772623"
+    },
+    {
+      "file": "collections/buffett/1978_Letter_19790326.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1978_Letter_19790326.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1978,
+      "signingDate": "1979-03-26",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1978.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 38750,
+      "sha256": "59be304a548269f88a9cc00e712e7f7624bfbe6b8860dd98a3ebd2281db8bdf0"
+    },
+    {
+      "file": "collections/buffett/1979_Letter_19800303.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1979_Letter_19800303.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1979,
+      "signingDate": "1980-03-03",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1979.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 51328,
+      "sha256": "641536c720b5be807c14f52b28659eb8e2966b6ad090fd49fae298c9018f356e"
+    },
+    {
+      "file": "collections/buffett/1980_Letter_19810227.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1980_Letter_19810227.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1980,
+      "signingDate": "1981-02-27",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1980.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 57218,
+      "sha256": "3d9ebd3e675a56af105bd59aa502148dd67e914b3f75d66300b743210a82c5a5"
+    },
+    {
+      "file": "collections/buffett/1981_Letter_19820226.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1981_Letter_19820226.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1981,
+      "signingDate": "1982-02-26",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1981.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 54384,
+      "sha256": "b32abba44d884f634e2b4e105726406985eb33ba74c72c32e6c991c678a83f3d"
+    },
+    {
+      "file": "collections/buffett/1982_Letter_19830303.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1982_Letter_19830303.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1982,
+      "signingDate": "1983-03-03",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1982.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 60727,
+      "sha256": "e47fe9e684c3ded562c4698e7e38c84eb20273c91498765fb3339daca21f1af8"
+    },
+    {
+      "file": "collections/buffett/1983_Letter_19840314.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1983_Letter_19840314.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1983,
+      "signingDate": "1984-03-14",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1983.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 98146,
+      "sha256": "1f7d6a5c026681c56afd3ec86a41462c29037ec34dc828db297182836c7c86e4"
+    },
+    {
+      "file": "collections/buffett/1984_Letter_19850225.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1984_Letter_19850225.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1984,
+      "signingDate": "1985-02-25",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1984.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 89907,
+      "sha256": "2d154d6d96085e8138553cc57bf87241328fb5c8ae0623b8b3242d1833435b0a"
+    },
+    {
+      "file": "collections/buffett/1985_Letter_19860304.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1985_Letter_19860304.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1985,
+      "signingDate": "1986-03-04",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1985.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 95513,
+      "sha256": "2f1f747f4f7e313c7f5f98dc6772e6f25dcf5668f570ae1993a3f18958247d06"
+    },
+    {
+      "file": "collections/buffett/1986_Letter_19870227.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1986_Letter_19870227.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1986,
+      "signingDate": "1987-02-27",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1986.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 114621,
+      "sha256": "94b499b00038ed03f53555f455379a78677e3d25d6af65c56308491ffb76f9d8"
+    },
+    {
+      "file": "collections/buffett/1987_Letter_19880229.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1987_Letter_19880229.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1987,
+      "signingDate": "1988-02-29",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1987.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 89547,
+      "sha256": "090064b2601117f4bc997ef4e05401a2b859370ad2bc909fae07a707839ea165"
+    },
+    {
+      "file": "collections/buffett/1988_Letter_19890228.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1988_Letter_19890228.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1988,
+      "signingDate": "1989-02-28",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1988.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 86667,
+      "sha256": "16941da1386221978b8adc78dba6a813ac720d6bfe6f523312a21743e6023fc5"
+    },
+    {
+      "file": "collections/buffett/1989_Letter_19900302.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1989_Letter_19900302.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1989,
+      "signingDate": "1990-03-02",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1989.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 99653,
+      "sha256": "83966b5af6a361a42da17bba2b7de6026444d24a844c322a75c6ab948d80dc1f"
+    },
+    {
+      "file": "collections/buffett/1990_Letter_19910301.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1990_Letter_19910301.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1990,
+      "signingDate": "1991-03-01",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1990.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 119898,
+      "sha256": "d0cbd3c264b1ea66f6b2a3bbb022fca8b0faeee066ce3ce950d542d3efb53c68"
+    },
+    {
+      "file": "collections/buffett/1991_Letter_19920228.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1991_Letter_19920228.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1991,
+      "signingDate": "1992-02-28",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1991.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 70908,
+      "sha256": "696411b18da442fa2a1deb8464efb8f79d35e4b4d7dabfd119655392488e1e4e"
+    },
+    {
+      "file": "collections/buffett/1992_Letter_19930301.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1992_Letter_19930301.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1992,
+      "signingDate": "1993-03-01",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1992.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 81984,
+      "sha256": "dff12430c1daefd1dd1006b141cf25ced278b526e960af5507d17da74eb7bd24"
+    },
+    {
+      "file": "collections/buffett/1993_Letter_19940301.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1993_Letter_19940301.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1993,
+      "signingDate": "1994-03-01",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1993.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 80320,
+      "sha256": "6d9ffa4b4f15023ee73b1a7d6018936507600f92322ad4ce54c585da7d392203"
+    },
+    {
+      "file": "collections/buffett/1994_Letter_19950307.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1994_Letter_19950307.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1994,
+      "signingDate": "1995-03-07",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1994.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 71833,
+      "sha256": "39d7b79d39b3da236abc7eea1715c4b637290280ef412f98f689fecdac45a0f3"
+    },
+    {
+      "file": "collections/buffett/1995_Letter_19960301.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1995_Letter_19960301.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1995,
+      "signingDate": "1996-03-01",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1995.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 84298,
+      "sha256": "1b71c5583425bb331389c7bb3a70be6b8b12be68d297eb9fb35a88a1b5a01330"
+    },
+    {
+      "file": "collections/buffett/1996_Letter_19970228.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1996_Letter_19970228.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1996,
+      "signingDate": "1997-02-28",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1996.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 85322,
+      "sha256": "61a4bb08492816f8f7be6652b33bbc81e86edb9c9b5a454ddf677921eb536a2a"
+    },
+    {
+      "file": "collections/buffett/1997_Letter_19980227.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1997_Letter_19980227.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1997,
+      "signingDate": "1998-02-27",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1997.html",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 101623,
+      "sha256": "00ce0928dde1a687355deac0e9231752dc1e3d4bb8b98270e9b6dbf9b42d523b"
+    },
+    {
+      "file": "collections/buffett/1998_Letter_19990301.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1998_Letter_19990301.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1998,
+      "signingDate": "1999-03-01",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1998ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 78409,
+      "sha256": "1d798cda07b82e582643a0d9c0a5adf9a141f908426e666774fca9a592944941"
+    },
+    {
+      "file": "collections/buffett/1999_Letter_20000301.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/1999_Letter_20000301.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 1999,
+      "signingDate": "2000-03-01",
+      "originalSource": "https://www.berkshirehathaway.com/letters/1999ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 98772,
+      "sha256": "24eb701fc5375c10ab18935d91e0eab70e8c59fe04f22f7b49f81285d5839647"
+    },
+    {
+      "file": "collections/buffett/2000_Letter_20010228.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2000_Letter_20010228.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2000,
+      "signingDate": "2001-02-28",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2000ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 94218,
+      "sha256": "401a40b7011271dfc00c246a92aefd30887a6fdaf53ab0c8a1132b3d6c3078b9"
+    },
+    {
+      "file": "collections/buffett/2001_Letter_20020228.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2001_Letter_20020228.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2001,
+      "signingDate": "2002-02-28",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2001ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 213216,
+      "sha256": "50a79a227522a66ef79286a50ff9fb4b39dec5d025431dbb4ecedf126ad0caa0"
+    },
+    {
+      "file": "collections/buffett/2002_Letter_20030221.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2002_Letter_20030221.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2002,
+      "signingDate": "2003-02-21",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2002ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 187071,
+      "sha256": "50492594fa06be7ad895fce63e57f7aca14aab24ea0d70dc6ae2161c26953c90"
+    },
+    {
+      "file": "collections/buffett/2003_Letter_20040227.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2003_Letter_20040227.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2003,
+      "signingDate": "2004-02-27",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2003ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 200698,
+      "sha256": "207377b7b267bbf327cbc49da20dd749b564328b31e0224d70982b7885b5475e"
+    },
+    {
+      "file": "collections/buffett/2004_Letter_20050228.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2004_Letter_20050228.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2004,
+      "signingDate": "2005-02-28",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2004ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 613994,
+      "sha256": "d26d34d2e6b6f19e07844553069c4a113874749ae6317d5f4a33f0b11fb32768"
+    },
+    {
+      "file": "collections/buffett/2005_Letter_20060228.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2005_Letter_20060228.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2005,
+      "signingDate": "2006-02-28",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2005ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 541491,
+      "sha256": "e0c91795c8709ed2376ba67e5de5dbc2857d1bc15e3ed742bf6ac95f5850cc2b"
+    },
+    {
+      "file": "collections/buffett/2006_Letter_20070228.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2006_Letter_20070228.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2006,
+      "signingDate": "2007-02-28",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2006ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 495007,
+      "sha256": "f12c2abd96a052747157fcabd26f7ef5ab4df1c2747b1af8c42abd803e57a7b6"
+    },
+    {
+      "file": "collections/buffett/2007_Letter_20080201.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2007_Letter_20080201.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2007,
+      "signingDate": "2008-02-01",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 476332,
+      "sha256": "8288aa8a17b677ca1215c31ef0afb887d3f95dbb0e2241f77b54b51f0c3f7cfa"
+    },
+    {
+      "file": "collections/buffett/2008_Letter_20090227.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2008_Letter_20090227.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2008,
+      "signingDate": "2009-02-27",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2008ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 132043,
+      "sha256": "46920242cbb861fd844453d5e20edd8b0ecea977d85111cf2a7cfb249913c6cf"
+    },
+    {
+      "file": "collections/buffett/2009_Letter_20100226.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2009_Letter_20100226.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2009,
+      "signingDate": "2010-02-26",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2009ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 119109,
+      "sha256": "f53e845e58cf4cc34c78538c662a0aebcbd5689fda3f16eaa605a73fee3d31df"
+    },
+    {
+      "file": "collections/buffett/2010_Letter_20110226.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2010_Letter_20110226.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2010,
+      "signingDate": "2011-02-26",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2010ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 309592,
+      "sha256": "50425cd27fd39fa50a94256d9ff69e8c50b8d6d1b8935e5db9df0fd2bbdf76ad"
+    },
+    {
+      "file": "collections/buffett/2011_Letter_20120225.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2011_Letter_20120225.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2011,
+      "signingDate": "2012-02-25",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2011ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 129396,
+      "sha256": "6f5125e45c30007cd3188092cd59d339c7d8266b2f6c8e87387ad397ac1c0083"
+    },
+    {
+      "file": "collections/buffett/2012_Letter_20130301.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2012_Letter_20130301.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2012,
+      "signingDate": "2013-03-01",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2012ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 136334,
+      "sha256": "a14b3a546e903974dc654e10213316f75bfa0a8b6e038dc673e8602bce225573"
+    },
+    {
+      "file": "collections/buffett/2013_Letter_20140228.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2013_Letter_20140228.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2013,
+      "signingDate": "2014-02-28",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2013ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 257211,
+      "sha256": "ad24565997a09a1f7ef752da875161a24e025329510f3489afd912ff1e2673f5"
+    },
+    {
+      "file": "collections/buffett/2014_Letter(1)_20150227.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2014_Letter(1)_20150227.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2014,
+      "signingDate": "2015-02-27",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2014ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 362079,
+      "sha256": "dd00248b32ad1f67234bb4dba66755bf45a623bd94e40465a2a88707b73cd426"
+    },
+    {
+      "file": "collections/buffett/2014_Letter(2)_20150227.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2014_Letter(2)_20150227.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2014,
+      "signingDate": "2015-02-27",
+      "originalSource": "https://www.berkshirehathaway.com/SpecialLetters/WEB%20BH%2050th.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 80455,
+      "sha256": "a1a46b2e97b3e5a5f9fb37d14b472559e9ec0b7400ed1fc6c8b02227553fa558"
+    },
+    {
+      "file": "collections/buffett/2015_Letter_20160227.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2015_Letter_20160227.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2015,
+      "signingDate": "2016-02-27",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2015ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 2443422,
+      "sha256": "139d8db9c20f0f86316e4b815fdc86687985c7adcdbdd70605a188bcc804cde7"
+    },
+    {
+      "file": "collections/buffett/2016_Letter_20170225.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2016_Letter_20170225.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2016,
+      "signingDate": "2017-02-25",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2016ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 154712,
+      "sha256": "b8096f989e52bab3f18ad6ea7902891ddc038868df5437b89653719c79348d18"
+    },
+    {
+      "file": "collections/buffett/2017_Letter_20180224.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2017_Letter_20180224.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2017,
+      "signingDate": "2018-02-24",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2017ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 87641,
+      "sha256": "0b170cb5984255970c617cae0f7c575ea03c280ae00eeb77193d03e6195c6650"
+    },
+    {
+      "file": "collections/buffett/2018_Letter_20190223.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2018_Letter_20190223.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2018,
+      "signingDate": "2019-02-23",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2018ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 77566,
+      "sha256": "0e6531e162fcbc5ecb9c771dd468be1f0e06ff895ed38a26765e1338dbc4b3bd"
+    },
+    {
+      "file": "collections/buffett/2019_Letter_20200222.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2019_Letter_20200222.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2019,
+      "signingDate": "2020-02-22",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2019ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 76466,
+      "sha256": "d6df1c022f6bac02f430887ce59cfd0cf8945f69afe60f9c2e84d03dd4e67173"
+    },
+    {
+      "file": "collections/buffett/2020_Letter_20210227.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2020_Letter_20210227.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2020,
+      "signingDate": "2021-02-27",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2020ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 78896,
+      "sha256": "e556a52b8d4dc490d04c5f34bab98708d414cf1f632d9f68671d5a5c645afca5"
+    },
+    {
+      "file": "collections/buffett/2021_Letter_20220226.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2021_Letter_20220226.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2021,
+      "signingDate": "2022-02-26",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2021ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 64117,
+      "sha256": "fd5687aec746816b08113e9ccf8c4826eaa258906e66f7b4abe90c8b4f8b30ba"
+    },
+    {
+      "file": "collections/buffett/2022_Letter_20230225.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2022_Letter_20230225.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2022,
+      "signingDate": "2023-02-25",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2022ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 55589,
+      "sha256": "a99f263003295b177e8c50ec34f2307093857a357276527e98d5a6205e21a908"
+    },
+    {
+      "file": "collections/buffett/2023_Letter_20240224.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2023_Letter_20240224.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2023,
+      "signingDate": "2024-02-24",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2023ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 122415,
+      "sha256": "829169be21f4ce05202720fe5645cc1b9a5b1ae20bf5e6ebaff987349766eafd"
+    },
+    {
+      "file": "collections/buffett/2024_Letter(1)_20241125.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2024_Letter(1)_20241125.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2024,
+      "signingDate": "2024-11-25",
+      "originalSource": "https://www.berkshirehathaway.com/SpecialLetters/WEB%20past%20present%20future%2011-25.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 293783,
+      "sha256": "904414d77175195b649e0e7c6d7c846e8dbf4324de7740690a8885d0e0f9587b"
+    },
+    {
+      "file": "collections/buffett/2024_Letter(2)_20250222.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2024_Letter(2)_20250222.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2024,
+      "signingDate": "2025-02-22",
+      "originalSource": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 64860,
+      "sha256": "ff21ab9407dec219757587b6ce6a1bf30e59cfff15bb21e81d1faaec7f97a8a7"
+    },
+    {
+      "file": "collections/buffett/2025_Letter_20251110.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/2025_Letter_20251110.pdf",
+      "author": "Warren E. Buffett",
+      "fiscalYear": 2025,
+      "signingDate": "2025-11-10",
+      "originalSource": "https://www.berkshirehathaway.com/SpecialLetters/WEB%20special%20letter%2011-2025.pdf",
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 325648,
+      "sha256": "be499afab992b9f77353b341efdcc2a01ce09ee702ad88dd24afb91a7f3b9316"
+    },
+    {
+      "file": "collections/other-authors/1965_Letter(4)_19651109_Kenneth V. Chace.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/non-buffett/1965_Letter(4)_19651109_Kenneth%20V.%20Chace.pdf",
+      "author": "Kenneth V. Chace",
+      "fiscalYear": 1965,
+      "signingDate": "1965-11-09",
+      "originalSource": null,
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 19471,
+      "sha256": "bca8bda7e35428133ca66fa67b6ff4b83ef646a695309670ec233f366fba97cc"
+    },
+    {
+      "file": "collections/other-authors/1966_Letter(4)_19661202_Kenneth V. Chace.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/non-buffett/1966_Letter(4)_19661202_Kenneth%20V.%20Chace.pdf",
+      "author": "Kenneth V. Chace",
+      "fiscalYear": 1966,
+      "signingDate": "1966-12-02",
+      "originalSource": null,
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 30527,
+      "sha256": "2134046d64e5894249f3d60d77b7d6ee4cd748810ecbcc1932f43b5211851d34"
+    },
+    {
+      "file": "collections/other-authors/1967_Letter(5)_19680308_Kenneth V. Chace.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/non-buffett/1967_Letter(5)_19680308_Kenneth%20V.%20Chace.pdf",
+      "author": "Kenneth V. Chace",
+      "fiscalYear": 1967,
+      "signingDate": "1968-03-08",
+      "originalSource": null,
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 26680,
+      "sha256": "0044b912d249a90b8b429fe197a540dee7ddad984e78e8517a682021a9762028"
+    },
+    {
+      "file": "collections/other-authors/1968_Letter(4)_19690312_Kenneth V. Chace.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/non-buffett/1968_Letter(4)_19690312_Kenneth%20V.%20Chace.pdf",
+      "author": "Kenneth V. Chace",
+      "fiscalYear": 1968,
+      "signingDate": "1969-03-12",
+      "originalSource": null,
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 20934,
+      "sha256": "ab15f5e51d23a762a93883433741592495f39fc485e77196e5c5803020ca9512"
+    },
+    {
+      "file": "collections/other-authors/1969_Letter(6)_19700403_Kenneth V. Chace.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/non-buffett/1969_Letter(6)_19700403_Kenneth%20V.%20Chace.pdf",
+      "author": "Kenneth V. Chace",
+      "fiscalYear": 1969,
+      "signingDate": "1970-04-03",
+      "originalSource": null,
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 23196,
+      "sha256": "a585b140b1fb105110eaa2f1795e9e2df7ff18ecc986ff0959f65ce3baa4e547"
+    },
+    {
+      "file": "collections/other-authors/2014_Letter(3)_20150227_Charles T. Munger.pdf",
+      "url": "https://raw.githubusercontent.com/jayleecn/Warren-Buffett-Letters-1956-2025/master/letters-en-pdf/non-buffett/2014_Letter(3)_20150227_Charles%20T.%20Munger.pdf",
+      "author": "Charles T. Munger",
+      "fiscalYear": 2014,
+      "signingDate": "2015-02-27",
+      "originalSource": null,
+      "kind": "third-party PDF mirror; may be a typeset transcription",
+      "bytes": 34117,
+      "sha256": "d684b77276a01316208523a26b005b871682370b576777fae4c4b42561210d72"
+    },
+    {
+      "file": "supplemental/rbcpa-index.html",
+      "url": "https://www.rbcpa.com/warren-e-buffett/buffett-letters-1959-present/",
+      "bytes": 241954,
+      "sha256": "624fd09e6d5d61c0e7ab0a1eca98f57309ede80614ecdba1c218d85acbe3070e"
+    },
+    {
+      "file": "supplemental/rbcpa/1959.02.11.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1959.02.11.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 157354,
+      "sha256": "d54142ae64b4635ec3398df8ca5e3eabe175fd0c71ba2604642b607053c9c7bb"
+    },
+    {
+      "file": "supplemental/rbcpa/1960.02.20.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1960.02.20.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 144610,
+      "sha256": "5f98e87a2d2f7f2e3c2d2f2db8ad3f8f32eeee68d06bafdffd9f8be9ba0b7199"
+    },
+    {
+      "file": "supplemental/rbcpa/1961.01.30.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1961.01.30.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 415360,
+      "sha256": "098079c75e0ab1549b3e0bf9949c6e88bf671da35132ea8914934332c68b7300"
+    },
+    {
+      "file": "supplemental/rbcpa/1961.07.22.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1961.07.22.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 139137,
+      "sha256": "52d10f91466121925d0f52eebb613a65b850d3faee1db2ce17c45000c4128aa4"
+    },
+    {
+      "file": "supplemental/rbcpa/1962.01.24.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1962.01.24.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 589886,
+      "sha256": "3a7a7d0fed9f7ccacd6e33cced37e26accb8fdb4b1d7c7bf99e8cea123a644c6"
+    },
+    {
+      "file": "supplemental/rbcpa/1962.07.06.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1962.07.06.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 309995,
+      "sha256": "e4117763ed5c2fef097dd54f68136607aa2ba17f2d63a7204545a4a9cae4c363"
+    },
+    {
+      "file": "supplemental/rbcpa/1962.12.24-1.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1962.12.24-1.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 77247,
+      "sha256": "bbf5fec72259bbcbe8fc70d3524ac893b6e4873dd2e51af0113b04a43c80b5ac"
+    },
+    {
+      "file": "supplemental/rbcpa/1963.01.18.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1963.01.18.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 724364,
+      "sha256": "54e3f0877e096c4ddc4929d2673ea7459520563782715f849a5fe142eb8aedf0"
+    },
+    {
+      "file": "supplemental/rbcpa/1963.07.10.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1963.07.10.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 336719,
+      "sha256": "482975426685989b8d5abaee3e4fa23f3a013735831ab472926234a62fd28167"
+    },
+    {
+      "file": "supplemental/rbcpa/1963.11.06.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1963.11.06.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 98634,
+      "sha256": "c53246545592f242eeb1b6e4ae5c7059b16c3261fb86114719ea1b781c2f4368"
+    },
+    {
+      "file": "supplemental/rbcpa/1963.12.26.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1963.12.26.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 78004,
+      "sha256": "1cf3f34ba729ed24c2c216e43e91a01a895f703fbf22de403894f019797ae173"
+    },
+    {
+      "file": "supplemental/rbcpa/1964.01.18.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1964.01.18.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 765183,
+      "sha256": "b12c88fd96f13797d27aeac4cf59b39e5ea661477d81bb90063f66e4c10cf869"
+    },
+    {
+      "file": "supplemental/rbcpa/1964.07.08.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1964.07.08.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 257311,
+      "sha256": "c911e198b3b510f68bac7d12f849ba16d272ce8337c4296377bfc26237ecc5f5"
+    },
+    {
+      "file": "supplemental/rbcpa/1965.01.18.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1965.01.18.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 817579,
+      "sha256": "c5404c1dae9bd293e183057e99b37cfb59d7bd88fbf05775bca8cf38ede25e21"
+    },
+    {
+      "file": "supplemental/rbcpa/1965.07.09.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1965.07.09.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 245886,
+      "sha256": "7580549e99e1941cb3fc45de798e9ae0fb855d44fda90cad21a9b3c57c0e1ab9"
+    },
+    {
+      "file": "supplemental/rbcpa/1965.11.01.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1965.11.01.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 78903,
+      "sha256": "b1f3eefbef75577bd026def605ae506671a7c545c76a4479cc8175bf7d930765"
+    },
+    {
+      "file": "supplemental/rbcpa/1966.01.20.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1966.01.20.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 750848,
+      "sha256": "07b34f82e5920b8546f48ef31e0dbf2a13af239c4e006e7ba907d70f6eaaa995"
+    },
+    {
+      "file": "supplemental/rbcpa/1966.07.12.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1966.07.12.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 303802,
+      "sha256": "8459f5f2d975bc7ee74f6b9884602c8dfae794063a824d3017f532fe97bf36a8"
+    },
+    {
+      "file": "supplemental/rbcpa/1966.11.01.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1966.11.01.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 167396,
+      "sha256": "c71b4cdef49024ed0ddb7f81398fffad92900b26b4a0cf39d89db333cb108380"
+    },
+    {
+      "file": "supplemental/rbcpa/1967.01.25.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1967.01.25.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 532089,
+      "sha256": "5df72d026a56f8409f283cd6ac5a07eba49d80a4ff66710319663054f38d2ba8"
+    },
+    {
+      "file": "supplemental/rbcpa/1967.07.12.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1967.07.12.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 159578,
+      "sha256": "cedb3a5c3013a004db7fd6f3f00a014d6a943dbe1b5f2fcdf2a44446c6e1dd2a"
+    },
+    {
+      "file": "supplemental/rbcpa/1967.10.09.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1967.10.09.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 314967,
+      "sha256": "f59bfdc444b682d6e1f574add65c678b9030bfa50e5385553c9506d91221530e"
+    },
+    {
+      "file": "supplemental/rbcpa/1967.11.01.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1967.11.01.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 94592,
+      "sha256": "d2414f8c8db64e58f1d746a50ca8adb8f9853e6f3a546eff7fabe4833d8a5d31"
+    },
+    {
+      "file": "supplemental/rbcpa/1968.01.24.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1968.01.24.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 283672,
+      "sha256": "612f1bbd9e72e095421dedbabd5e557bc3a833a87beb6e0d8cbb3b8ad47d1f1b"
+    },
+    {
+      "file": "supplemental/rbcpa/1968.07.11.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1968.07.11.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 204381,
+      "sha256": "c7cbc90ff5b205414f4a01f6e214febbd265f5cf2fc3758e24d7bef143c29106"
+    },
+    {
+      "file": "supplemental/rbcpa/1968.11.01.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1968.11.01.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 97361,
+      "sha256": "8319a5f7381c9288d13c39b666d3e47ced69ab66dbb277aec5460960620b7bce"
+    },
+    {
+      "file": "supplemental/rbcpa/1969.01.22.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1969.01.22.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 371996,
+      "sha256": "14f983425cb67bd334b3d9ff7480e5c7b02d779eec4b926c9dc6dad9c3afd981"
+    },
+    {
+      "file": "supplemental/rbcpa/1969.05.29.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1969.05.29.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 198929,
+      "sha256": "e90787d90754f3fbad7f8f22c3564aa22aca32d98ebe55ba73b611b5becf0618"
+    },
+    {
+      "file": "supplemental/rbcpa/berkshire_1973_-letter.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/berkshire_1973_-letter.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 193093,
+      "sha256": "43383d0dcc7af95460b14d73006ad7ac5557ac3873f09ce94f4288413721976a"
+    },
+    {
+      "file": "supplemental/rbcpa/1976.pdf",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2016/12/1976.pdf",
+      "kind": "historical letters linked from RBCPA; authorship requires document review",
+      "bytes": 471947,
+      "sha256": "8aa14ccd9e6495fd6f2685fad8ad16c06fd432a26f09364828dfa0564aaf006b"
+    },
+    {
+      "file": "standalone/nov1025.pdf",
+      "url": "https://www.berkshirehathaway.com/news/nov1025.pdf",
+      "author": "Warren E. Buffett",
+      "kind": "2025 Thanksgiving message",
+      "bytes": 325648,
+      "sha256": "be499afab992b9f77353b341efdcc2a01ce09ee702ad88dd24afb91a7f3b9316"
+    },
+    {
+      "file": "standalone/sep1826.pdf",
+      "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+      "author": "Warren E. Buffett",
+      "kind": "2026 chairman transition letter",
+      "bytes": 110694,
+      "sha256": "21bae239da559f1d85e1de027024923df373cf3977227aa6127a96e55add745f"
+    },
+    {
+      "file": "standalone/nov1626.pdf",
+      "url": "https://www.berkshirehathaway.com/news/nov1626.pdf",
+      "author": "Warren E. Buffett",
+      "kind": "2026 Thanksgiving message",
+      "bytes": 211935,
+      "sha256": "b9e2fd962805e7cd3d6b8ff301046669aa94a0044f9b7fd2a98bebd337967512"
+    },
+    {
+      "file": "standalone/nov2524.pdf",
+      "url": "https://www.berkshirehathaway.com/news/nov2524.pdf",
+      "author": "Warren E. Buffett",
+      "kind": "2024 philanthropic message",
+      "bytes": 293783,
+      "sha256": "904414d77175195b649e0e7c6d7c846e8dbf4324de7740690a8885d0e0f9587b"
+    },
+    {
+      "file": "standalone/nov2123.pdf",
+      "url": "https://www.berkshirehathaway.com/news/nov2123.pdf",
+      "author": "Warren E. Buffett",
+      "kind": "2023 philanthropic message",
+      "bytes": 277360,
+      "sha256": "e935c7c82d7e80bf19eda5169ecd72fa0b2f2ed7c7dee24c4674d4dad06c19f3"
+    }
+  ],
+  "failures": []
+}

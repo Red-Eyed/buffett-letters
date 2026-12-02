@@ -1,0 +1,48 @@
+{
+  "downloadedAt": "2026-12-02T06:28:23.109Z",
+  "source": "https://www.berkshirehathaway.com/donate/webdonat.html",
+  "records": [
+    {
+      "file": "jun2321.pdf",
+      "url": "https://www.berkshirehathaway.com/donate/jun2321.pdf",
+      "bytes": 171158,
+      "sha256": "f71854fd0ff5fd79ecf710882ab06036000f79ad692f900d60c3552e4bd4f90c"
+    },
+    {
+      "file": "bmgfltr.pdf",
+      "url": "https://www.berkshirehathaway.com/donate/bmgfltr.pdf",
+      "bytes": 16048,
+      "sha256": "c9d2d1ad0df6543e138ce6ddbe3c036ff29ff6563638fff88365a6f712a0b098"
+    },
+    {
+      "file": "stbfltr.pdf",
+      "url": "https://www.berkshirehathaway.com/donate/stbfltr.pdf",
+      "bytes": 15345,
+      "sha256": "a40d4fb9806d10de50821976e00c8287e9381c61262473c938a19f5587d9c68e"
+    },
+    {
+      "file": "hgbltr.pdf",
+      "url": "https://www.berkshirehathaway.com/donate/hgbltr.pdf",
+      "bytes": 15881,
+      "sha256": "c68e9eb85b8aafc62553ada41919c25cf587ab993eb50d266a93b0c05d920efe"
+    },
+    {
+      "file": "sabltr.pdf",
+      "url": "https://www.berkshirehathaway.com/donate/sabltr.pdf",
+      "bytes": 15853,
+      "sha256": "2d6def3938077c0708f8cc2125b9ea9592fbae09bf84a945c95736445715d33b"
+    },
+    {
+      "file": "pabltr.pdf",
+      "url": "https://www.berkshirehathaway.com/donate/pabltr.pdf",
+      "bytes": 15884,
+      "sha256": "ce750617496d35a89bdde20dbe3cda92ebd43f9732e2809688d2e5d4e7e739f4"
+    },
+    {
+      "file": "shpltr.pdf",
+      "url": "https://www.berkshirehathaway.com/donate/shpltr.pdf",
+      "bytes": 172170,
+      "sha256": "d3bce6f626d48095f8660cecfa0f0a42ebe3d3954087288b8f3bd993446c758c"
+    }
+  ]
+}
